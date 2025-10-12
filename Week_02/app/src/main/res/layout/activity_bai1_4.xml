@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".Bai_1_4_Activity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nhập tên:"
+            android:textSize="18sp"
+            android:layout_marginRight="8dp"
+            android:background="#D7CCC8"
+            android:padding="4dp" />
+
+        <EditText
+            android:id="@+id/edtTen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Nhập tên"
+            android:inputType="textPersonName"
+            android:layout_marginRight="8dp"/>
+
+        <Button
+            android:id="@+id/btnNhap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nhập" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtSelection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="position : ; value ="
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"
+        android:background="#80CBC4"
+        android:padding="6dp"/>
+
+    <ListView
+        android:id="@+id/listViewTen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:dividerHeight="2dp" />
+
+</LinearLayout>

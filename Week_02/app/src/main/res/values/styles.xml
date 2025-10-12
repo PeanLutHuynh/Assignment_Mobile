@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="CalcBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:layout_margin">0.05dp</item>
+        <item name="android:background">#D3D3D3</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="CalcBtn.Light" parent="CalcBtn">
+        <item name="android:background">#D3D3D3</item>
+    </style>
+
+    <style name="CalcBtn.Gray" parent="CalcBtn">
+        <item name="android:background">#A5A5A5</item>
+    </style>
+
+    <style name="CalcBtn.Orange" parent="CalcBtn">
+        <item name="android:background">#FF9500</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

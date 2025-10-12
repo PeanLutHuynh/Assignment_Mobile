@@ -1,1 +1,13 @@
-/.idea
+# Added by Studio
+.idea
+.gradle
+local.properties
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+captures/
+.DS_Store
+/captures
+.externalNativeBuild
